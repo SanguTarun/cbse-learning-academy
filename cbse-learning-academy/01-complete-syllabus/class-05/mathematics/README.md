@@ -1,64 +1,60 @@
-# Class 5 Mathematics — Chapter-wise Concept Library (2026–27)
+# Class 5 Mathematics — Maths Mela (2026–27)
 
-**Official textbook:** [NCERT *Maths Mela*, Grade 5](https://ncert.nic.in/textbook.php) (2026–27 reprint). **Scope:** Original supplementary explanations and exercises aligned broadly with the textbook. Not a substitute for the official book.
+**Curriculum source:** NCERT *Maths Mela*, Grade 5, 2026–27 reprint. [Official textbook portal](https://ncert.nic.in/textbook.php) · [Official book PDF](https://ncert.nic.in/textbook/pdf/eemm1ps.pdf).
 
-**Progress:** Full 15-chapter directory added. **Only Chapter 1 has an initial original concept lesson**. The remaining concept maps are learning previews, **not verified complete chapter notes**.
+**Scope:** The chapter titles are aligned with the NCERT contents. Each of the **15 chapters now has an original introductory concept lesson, a self-test and a quick-reference mind map.** These are **supplementary drafts**, not an audited reproduction of every textbook subtopic or an educator-approved substitute for the book.
 
-## Mathematics: whole-course mind map
+## Whole-course learning map
 
 ```text
-                         CLASS 5 MATHEMATICS
-                                 |
-        +------------------------+------------------------+
-        |                        |                        |
-    NUMBER SENSE             SHAPES & SPACE         MEASUREMENT
-        |                        |                        |
-  place value; compare      angles; patterns;       length; weight;
-  operations; fractions     symmetry; location      capacity; time
-        |                        |                        |
-        +------------------+-----+------------------------+
-                           |
-                    REAL-LIFE MATHS
-                           |
-                   travel; farms; data;
-                   pictographs; problems
+                       CLASS 5 MATHEMATICS
+                                  |
+        +-------------------------+-----------------------+
+        |                         |                       |
+  NUMBERS & OPERATIONS       SHAPES & SPACE         MEASUREMENT
+  place value, fractions,   angles, symmetry,       length, mass,
+  multiplication, division  designs, map grids      capacity, time
+        |                         |                       |
+        +-------------------------+-----------------------+
+                                  |
+                           DATA & REASONING
+                         pictographs, patterns,
+                         real-life problem solving
 ```
 
-## Chapter directory
+## Open any chapter — lesson, exam preparation and mind map
 
-| # | NCERT chapter | Concept preview (original study navigation) | Lesson status |
-|---:|---|---|---|
-| 1 | [We the Travellers — I](chapters/01-we-the-travellers-i.md) | Large numbers, place value, comparisons and travel-based word problems | **Starter lesson written** |
-| 2 | Fractions | Equal parts, numerators/denominators, comparison | Planned |
-| 3 | Angles as Turns | Quarter/half/full turns and angles | Planned |
-| 4 | We the Travellers — II | Travel mathematics, calculations and real situations | Planned |
-| 5 | Far and Near | Distance, estimation and measurement | Planned |
-| 6 | The Dairy Farm | Quantities, calculations and farm-based problems | Planned |
-| 7 | Shapes and Patterns | Geometric shapes, repeating arrangements | Planned |
-| 8 | Weight and Capacity | Mass and liquid capacity, unit conversion | Planned |
-| 9 | Coconut Farm | Everyday arithmetic and farm-based reasoning | Planned |
-| 10 | Symmetrical Designs | Lines of symmetry and reflective designs | Planned |
-| 11 | Grandmother's Quilt | Shapes, layouts and mathematical design | Planned |
-| 12 | Racing Seconds | Time intervals and calculation | Planned |
-| 13 | Animal Jumps | Number patterns and mathematical reasoning | Planned |
-| 14 | Maps and Locations | Relative position and map interpretation | Planned |
-| 15 | Data Through Pictures | Pictographs, interpreting visual data | Planned |
+| # | Original concept lesson | Exam self-test | Quick-reference mind map | Status |
+|---:|---|---|---|---|
+| 1 | [We the Travellers — I](chapters/01-we-the-travellers-i.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-01-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-01-mind-map.md) | Original study draft |
+| 2 | [Fractions](chapters/02-fractions.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-02-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-02-mind-map.md) | Original study draft |
+| 3 | [Angles as Turns](chapters/03-angles-as-turns.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-03-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-03-mind-map.md) | Original study draft |
+| 4 | [We the Travellers — II](chapters/04-we-the-travellers-ii.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-04-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-04-mind-map.md) | Original study draft |
+| 5 | [Far and Near](chapters/05-far-and-near.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-05-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-05-mind-map.md) | Original study draft |
+| 6 | [The Dairy Farm](chapters/06-the-dairy-farm.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-06-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-06-mind-map.md) | Original study draft |
+| 7 | [Shapes and Patterns](chapters/07-shapes-and-patterns.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-07-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-07-mind-map.md) | Original study draft |
+| 8 | [Weight and Capacity](chapters/08-weight-and-capacity.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-08-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-08-mind-map.md) | Original study draft |
+| 9 | [Coconut Farm](chapters/09-coconut-farm.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-09-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-09-mind-map.md) | Original study draft |
+| 10 | [Symmetrical Designs](chapters/10-symmetrical-designs.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-10-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-10-mind-map.md) | Original study draft |
+| 11 | [Grandmother's Quilt](chapters/11-grandmothers-quilt.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-11-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-11-mind-map.md) | Original study draft |
+| 12 | [Racing Seconds](chapters/12-racing-seconds.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-12-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-12-mind-map.md) | Original study draft |
+| 13 | [Animal Jumps](chapters/13-animal-jumps.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-13-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-13-mind-map.md) | Original study draft |
+| 14 | [Maps and Locations](chapters/14-maps-and-locations.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-14-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-14-mind-map.md) | Original study draft |
+| 15 | [Data Through Pictures](chapters/15-data-through-pictures.md) | [Practice](../../../02-exam-preparation/class-05/mathematics/chapter-15-practice.md) | [Mind map](../../../03-quick-reference/class-05/mathematics/chapter-15-mind-map.md) | Original study draft |
 
-**Important:** The chapter titles follow the *Maths Mela* contents. These concept previews are educational navigation labels, not a claim that every bullet is an exact NCERT subsection. Check the official chapter before building each full lesson.
+## How to study a chapter
 
-## Three connected learning paths
+1. Read its [original concept lesson](chapters/01-we-the-travellers-i.md) and explain the idea in your own words.
+2. Work examples without looking at the answers.
+3. Attempt the linked practice, then check your reasoning.
+4. Revise using the quick mind map.
+5. Open the official NCERT textbook and compare: **our notes may omit or extend some textbook ideas**.
 
-1. **Learn:** [Chapter 1 — original concept explanation](chapters/01-we-the-travellers-i.md)
-2. **Prepare:** [Chapter 1 — original exam practice and solutions](../../../02-exam-preparation/class-05/mathematics/chapter-01-practice.md)
-3. **Revise:** [Chapter 1 — quick-reference mind map](../../../03-quick-reference/class-05/mathematics/chapter-01-mind-map.md)
+## What remains before we call this a *complete syllabus*
 
-## Definition of a complete chapter
+- Independent verification of every textbook activity, unit and learning outcome for 2026–27.
+- Expansion of shorter drafts into full worked lessons, diagnostics and differentiated exercises.
+- Mathematical proofread and a teacher/child readability review.
+- Confirmation that each lesson's examples fit the actual chapter topic and grade level.
 
-- [ ] Map every actual textbook subtopic against the current official edition.
-- [ ] Explain concepts from simple to advanced with original examples.
-- [ ] Provide a concept/mind map and everyday application.
-- [ ] Provide chapter exercises, solutions and an exam-style self-test.
-- [ ] Check mathematical accuracy and reading difficulty.
-- [ ] Record reviewer, version and source reference.
-
-**Primary reference:** [Official NCERT textbook portal](https://ncert.nic.in/textbook.php). For the specific class, select Grade V → Mathematics → *Maths Mela*. Do not upload or reproduce the textbook itself.
+**Content status:** 15/15 chapter titles linked; 15/15 original study drafts, self-tests and quick cards created; **0/15 formally educator-reviewed**. A draft is not the same as complete curriculum coverage.
