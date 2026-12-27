@@ -4,6 +4,17 @@
 
 > **Project stage:** Repository architecture and preliminary syllabus/subject mapping only. It does **not** yet contain complete chapter notes for every class. Not affiliated with CBSE or NCERT. The academic-year reference is **2026–27**, and future sessions should be versioned separately.
 
+## Class 10 — emergency one-stop revision architecture
+
+**[Choose Class 10 subject](01-complete-syllabus/class-10/README.md)** → find a chapter → access mind map, running notes, rapid revision, verified PYQs and proven repeats.
+
+- [Real Numbers: first complete *navigation* chapter pack](01-complete-syllabus/class-10/mathematics/chapters/01-real-numbers/README.md)
+- [Five-resource chapter authoring standard](docs/chapter-pack-standard.md)
+- [Actual board PYQs and repeated-question evidence rules](docs/question-authenticity.md)
+- [Release status and source verification](docs/student-navigation-and-status.md)
+
+**Scope:** The class and subject directories exist, but **most actual Class 10 chapter packs are not written**, and the Real Numbers PYQ/repeated-question trackers contain no verified entries. Official current examination papers are linked; they are not copied.
+
 ## Class 5 Mathematics — first chapter-based example
 
 - [15-chapter syllabus directory and whole-subject mind map](01-complete-syllabus/class-05/mathematics/README.md)
