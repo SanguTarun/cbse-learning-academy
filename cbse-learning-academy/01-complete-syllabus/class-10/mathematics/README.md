@@ -4,11 +4,15 @@
 
 Mathematics Basic and Standard use the subject-specific CBSE sample paper variants. **Do not assume the exam patterns are interchangeable.**
 
+## First chapter pack example
+
+**[Real Numbers — open all five study resources](chapters/01-real-numbers/README.md)**: Mind Map, Running Notes, Rapid Revision, verified-PYQ tracker and repeated-question evidence tracker. The first three contain original study notes; **zero chapter-specific PYQs or repeats have been verified**, so those trackers are honestly empty.
+
 ## Find your chapter
 
 | # | Chapter | Five-resource study pack | Official source |
 | ---: | --- | --- | --- |
-| 1 | Real Numbers | Not drafted | [Official book](https://ncert.nic.in/textbook.php) |
+| 1 | [Real Numbers](chapters/01-real-numbers/README.md) | **Introductory pack created; PYQ and repeats unverified** | [Official book](https://ncert.nic.in/textbook.php) |
 | 2 | Polynomials | Not drafted | [Official book](https://ncert.nic.in/textbook.php) |
 | 3 | Pair of Linear Equations in Two Variables | Not drafted | [Official book](https://ncert.nic.in/textbook.php) |
 | 4 | Quadratic Equations | Not drafted | [Official book](https://ncert.nic.in/textbook.php) |
