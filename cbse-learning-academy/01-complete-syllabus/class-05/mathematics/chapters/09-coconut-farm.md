@@ -1,0 +1,62 @@
+# Grade 5 Maths — Chapter 9: Coconut Farm
+
+**2026–27 — original supplementary maths concept lesson.** This chapter title follows NCERT's *Maths Mela*. The explanations and questions are original learning aids, not complete official textbook coverage.
+
+[Official NCERT textbook portal](https://ncert.nic.in/textbook.php) · [Class 5 Maths index](../README.md)
+
+## The main idea
+
+Division is equal sharing or grouping. Divisor × quotient + remainder = dividend, and the remainder must be smaller than the divisor.
+
+## Concept mind map
+
+```text
+             COCONUT FARM
+                      |
+              WHAT DOES IT MEAN?
+                      |
+         EXPLAIN → TRY → CHECK
+                      |
+           APPLY IN REAL LIFE
+```
+
+## Explain it step by step
+
+1. **Read the situation:** Identify what is being counted, measured, compared or arranged.
+2. **Choose a mathematical method:** Decide whether it needs a conversion, a number operation, a geometric idea or a pattern.
+3. **Work carefully:** Keep units and intermediate results visible.
+4. **Verify:** Check using a reverse operation, estimate, drawing or another representation.
+
+## Worked examples
+
+1. 67 ÷ 8 = 8 remainder 3.
+2. 72 ÷ 9 = 8.
+3. 83 items packed 20 to a bag require 5 bags.
+
+**Think further:** Why does the method work? Can you invent a different example that uses the same rule?
+
+## Try an activity
+
+Sort 31 counters into groups of four.
+
+## Original practice
+
+1. Explain the chapter's key idea in your own words.
+2. Solve or demonstrate this independently: 72 ÷ 9 = 8.
+3. Explain why this statement is correct: 67 ÷ 8 = 8 remainder 3.
+4. Create a new word problem based on the home or classroom activity.
+
+**Answer guide:** Answers for questions 2 and 3 are contained in the worked examples. Questions 1 and 4 require correct reasoning and a mathematically consistent explanation.
+
+## Go deeper
+
+- Identify a possible mistake someone might make with this mathematical idea.
+- Show a visual or concrete method as well as a numerical method.
+- Compare two alternative strategies and explain which is simpler.
+
+## Continue
+
+- [Chapter practice](../../../../02-exam-preparation/class-05/mathematics/chapter-09-practice.md)
+- [Mind-map revision card](../../../../03-quick-reference/class-05/mathematics/chapter-09-mind-map.md)
+
+**Review status:** Introductory original lesson drafted; full subtopic-by-subtopic textbook audit and teacher review pending.
