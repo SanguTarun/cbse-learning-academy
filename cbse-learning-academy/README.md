@@ -4,6 +4,15 @@
 
 > **Project stage:** Repository architecture and preliminary syllabus/subject mapping only. It does **not** yet contain complete chapter notes for every class. Not affiliated with CBSE or NCERT. The academic-year reference is **2026–27**, and future sessions should be versioned separately.
 
+## Class 5 Mathematics — first chapter-based example
+
+- [15-chapter syllabus directory and whole-subject mind map](01-complete-syllabus/class-05/mathematics/README.md)
+- [Chapter 1 explanation](01-complete-syllabus/class-05/mathematics/chapters/01-we-the-travellers-i.md)
+- [Chapter 1 exam practice](02-exam-preparation/class-05/mathematics/chapter-01-practice.md)
+- [Chapter 1 quick reference mind map](03-quick-reference/class-05/mathematics/chapter-01-mind-map.md)
+
+**Coverage note:** Chapter 1 is a first independently written concept starter. Remaining chapters still require full lessons and reviewed exercises.
+
 ## Start here — three learning sections
 
 | I want to... | Open | Status |
