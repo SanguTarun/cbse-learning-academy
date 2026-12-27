@@ -10,4 +10,4 @@
 
 **Common concepts worth practising** (not claimed repeated): prime factorisation, HCF/LCM, rational versus irrational numbers. These are learning prompts, **not statistical forecasts**.
 
-[Official CBSE paper archive](https://www.cbse.gov.in/cbsenew/question-paper.html) · [Authenticity standard](../../../../docs/question-authenticity.md) · [Chapter hub](README.md)
+[Official CBSE paper archive](https://www.cbse.gov.in/cbsenew/question-paper.html) · [Authenticity standard](../../../../../docs/question-authenticity.md) · [Chapter hub](README.md)
