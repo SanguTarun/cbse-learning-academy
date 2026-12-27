@@ -29,3 +29,10 @@ For each applicable subject, add a folder with (a) verified source/academic sess
 - [ ] Independently verify exercise solutions
 - [ ] Add exam questions and revision links
 - [ ] Educator/student readability review
+
+
+## Chapter-wise student revision standard (planned)
+
+Future verified textbook chapters for this class will each have one navigable package: **Mind Map**, **Running Notes**, **Rapid Revision**, **Actual CBSE PYQ references** (where board papers apply) and **Evidence-backed Repeated Questions** (only if verified). For lower classes without board papers, use clearly labelled original school exam practice instead of fabricated PYQs.
+
+See [five-resource chapter pack standard](../../docs/chapter-pack-standard.md), [content status](../../docs/student-navigation-and-status.md), and the [Class 10 exemplar](../class-10/README.md). **The existence of this plan does not mean chapter material has been authored.**
