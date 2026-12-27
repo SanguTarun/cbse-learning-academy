@@ -34,7 +34,7 @@ Each chapter will receive: **Mind Map → Running Notes → Rapid Revision → P
 - [Official 2026–27 CBSE sample papers and marking schemes](https://cbseacademic.nic.in/SQP_CLASSX_2026-27.html)
 - [CBSE previous-year question papers](https://www.cbse.gov.in/cbsenew/question-paper.html)
 - [NCERT textbooks](https://ncert.nic.in/textbook.php)
-- [Question provenance rules](../../../../docs/question-authenticity.md)
-- [Chapter pack template](../../../../docs/chapter-pack-standard.md)
+- [Question provenance rules](../../../docs/question-authenticity.md)
+- [Chapter pack template](../../../docs/chapter-pack-standard.md)
 
 **Important:** Verify excluded, formative-only and map-work topics in the official 2026–27 subject syllabus before exam preparation. Do not assume textbook contents equal assessed syllabus.
