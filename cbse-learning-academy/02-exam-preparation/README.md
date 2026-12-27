@@ -1,6 +1,6 @@
 # 02 — Exam Preparation
 
-**Status: Architecture only — question sets and mock papers are not yet written.**
+**Status:** Class 5 Mathematics now has **15 original chapter self-tests with answer guidance**. Other classes and subjects remain planned; these are not official CBSE papers.
 
 ## Select the class first
 
@@ -8,6 +8,10 @@
 - Classes 5–8: class-specific chapter tests, worksheets and age-appropriate school assessments; do not impose board-exam patterns.
 - Classes 9–10: subject-wise school examination preparation; for Class 10, reference official 2026–27 CBSE sample papers and marking schemes.
 - Classes 11–12: electives depend on student stream/subject choices; for Class 12, use official subject-specific CBSE sample papers and marking schemes.
+
+## Available now
+
+**[Class 5 Mathematics: chapter-based practice](class-05/mathematics/)** — choose the test corresponding to a chapter in the [Maths directory](../01-complete-syllabus/class-05/mathematics/README.md).
 
 ## Planned components
 
