@@ -26,3 +26,8 @@ The 2026–27 curriculum and NCERT book selection still vary by **class, subject
 **Current status:** Learning-track structure only. Original lessons, worksheets, answer keys and review are not yet written.
 
 **Next milestone:** Prepare original, reviewed literacy and numeracy foundations with three skill bands and linked revision cards.
+
+
+## Original foundational practice
+
+[Open the combined Classes 1–4 concept starters](concept-starters.md): numeracy, reading, observation, time and money. Adapt to individual developmental readiness. These are **supplementary original activities**, not a merged official grade syllabus.
