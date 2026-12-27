@@ -5,7 +5,7 @@ This area prioritizes **dedicated class-by-class study from Class 5 to Class 12*
 | Learning stage | Open | Status |
 | --- | --- | --- |
 | **Classes 1–4 together** | [Foundation Learning — combined basics](foundation-classes-01-to-04/README.md) | Framework; original lessons pending |
-| Class 5 | [Class 05](class-05/README.md) | High-level subject map only |
+| Class 5 | [Class 05](class-05/README.md) | Maths 15-chapter original lesson/practice/revision drafts; English, Hindi and environmental concept starters. Full verification pending |
 | Class 6 | [Class 06](class-06/README.md) | High-level subject map only |
 | Class 7 | [Class 07](class-07/README.md) | High-level subject map only |
 | Class 8 | [Class 08](class-08/README.md) | High-level subject map only |
