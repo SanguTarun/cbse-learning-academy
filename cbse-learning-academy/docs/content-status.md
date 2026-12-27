@@ -28,6 +28,15 @@
 | Copyright and sources | Linked | Original text and official source links | Ongoing yearly checks and corrections |
 | Educator/student testing | **Not started** | No validated review records | Independent review and feedback before labeling content complete |
 
+## Class 10 student-first revision expansion
+
+- **Subject index created:** Mathematics, Science, Social Science (History, Geography, Political Science, Economics), English (Literature track), Hindi A/B, other language/optional selection.
+- **Chapter indexes drafted:** Maths, Science, Social Science and English have preliminary chapter/book title directories. These still need a 2026–27 *assessed scope* audit (including project-only chapters, exclusions and course differences).
+- **Five-resource design documented:** [Chapter pack standard](chapter-pack-standard.md) · [Question authenticity](question-authenticity.md).
+- **First sample chapter pack:** [Real Numbers](../01-complete-syllabus/class-10/mathematics/chapters/01-real-numbers/README.md) includes original mind map, running notes, rapid revision, plus separate PYQ/repeated-question tracking files. The latter two contain **zero verified items** and must not be described as completed PYQ collections.
+- **Remaining Class 10 chapter content:** Not drafted, not teacher-reviewed.
+- **Rest of Classes 5–12:** Class-specific routes are present; full five-resource packs are pending.
+
 ## Current Mathematics chapter availability
 
 All **15 of 15 chapter titles** in *Maths Mela* (Grade 5) have a corresponding original lesson draft, a test and a quick reference card. **No chapter is yet confirmed fully reviewed against all textbook subsections.**
