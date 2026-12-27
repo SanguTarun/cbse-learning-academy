@@ -12,4 +12,4 @@
 
 **Rules:** Do not call a newly written exercise a PYQ; do not confuse a sample paper with an actual previous board examination. Record exact year/set and link the CBSE original before including a question. Link rather than reproducing complete copyrighted papers.
 
-[Question authenticity policy](../../../../docs/question-authenticity.md) · [Chapter hub](README.md)
+[Question authenticity policy](../../../../../docs/question-authenticity.md) · [Chapter hub](README.md)
