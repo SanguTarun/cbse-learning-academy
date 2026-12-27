@@ -1,0 +1,25 @@
+# Project file manifest — grouped foundation 1–4, separate Classes 5–12
+
+- `.gitignore`
+- `01-complete-syllabus/README.md`
+- `01-complete-syllabus/class-05/README.md`
+- `01-complete-syllabus/class-06/README.md`
+- `01-complete-syllabus/class-07/README.md`
+- `01-complete-syllabus/class-08/README.md`
+- `01-complete-syllabus/class-09/README.md`
+- `01-complete-syllabus/class-10/README.md`
+- `01-complete-syllabus/class-11/README.md`
+- `01-complete-syllabus/class-12/README.md`
+- `01-complete-syllabus/foundation-classes-01-to-04/README.md`
+- `02-exam-preparation/README.md`
+- `02-exam-preparation/assessment-template.md`
+- `03-quick-reference/README.md`
+- `03-quick-reference/revision-card-template.md`
+- `CONTRIBUTING.md`
+- `LICENSE`
+- `README.md`
+- `docs/content-status.md`
+- `docs/copyright-and-safety.md`
+- `docs/official-cbse-ncert-sources.md`
+- `docs/syllabus-mapping-2026-27.md`
+- `docs/project-manifest.md`
