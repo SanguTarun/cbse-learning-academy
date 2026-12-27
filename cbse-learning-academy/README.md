@@ -11,15 +11,15 @@
 - [Chapter 1 exam practice](02-exam-preparation/class-05/mathematics/chapter-01-practice.md)
 - [Chapter 1 quick reference mind map](03-quick-reference/class-05/mathematics/chapter-01-mind-map.md)
 
-**Coverage note:** Chapter 1 is a first independently written concept starter. Remaining chapters still require full lessons and reviewed exercises.
+**Coverage update:** All 15 Class 5 maths chapter titles now link to original **introductory** lesson drafts, practice sheets and mind maps. These are not yet full, educator-reviewed textbook coverage. Class 5 English, Hindi, environmental-learning concept starters and combined Classes 1–4 fundamental exercises were also added.
 
 ## Start here — three learning sections
 
 | I want to... | Open | Status |
 | --- | --- | --- |
-| Learn a subject from basics to challenging examples | [01 Complete Syllabus](01-complete-syllabus/README.md) | **Subject map prepared; chapters pending** |
+| Learn a subject from basics to challenging examples | [01 Complete Syllabus](01-complete-syllabus/README.md) | **Class 5 Maths drafts + other concept starters; other chapters pending** |
 | Prepare for school tests and board exams | [02 Exam Preparation](02-exam-preparation/README.md) | **Framework prepared; original tests pending** |
-| Revise concepts quickly | [03 Quick Reference](03-quick-reference/README.md) | **Template prepared; notes pending** |
+| Revise concepts quickly | [03 Quick Reference](03-quick-reference/README.md) | **Class 5 Maths revision cards added; others pending** |
 | Check the correct academic-year curriculum | [Syllabus Mapping](docs/syllabus-mapping-2026-27.md) | **High-level mapping; subject/chapter cross-check pending** |
 | Read official NCERT/CBSE materials | [Official Source Index](docs/official-cbse-ncert-sources.md) | **Primary links collected** |
 | See what is finished versus planned | [Content Tracker](docs/content-status.md) | **Initial baseline** |
