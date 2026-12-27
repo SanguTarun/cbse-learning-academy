@@ -16,6 +16,15 @@ NCERT class 5 books; CBSE CT & AI framework. Use the links below and confirm cur
 
 [Official sources](../../docs/official-cbse-ncert-sources.md) · [Mapping](../../docs/syllabus-mapping-2026-27.md) · [Content tracker](../../docs/content-status.md)
 
+## Begin Mathematics now
+
+- **[Class 5 Maths — full chapter directory and course-level mind map](mathematics/README.md)**
+- [Chapter 1 — original concept lesson](mathematics/chapters/01-we-the-travellers-i.md)
+- [Chapter 1 — exam questions and solutions](../../../02-exam-preparation/class-05/mathematics/chapter-01-practice.md)
+- [Chapter 1 — quick-reference mind map](../../../03-quick-reference/class-05/mathematics/chapter-01-mind-map.md)
+
+The 15 chapter titles are mapped; **Chapter 1 is a starter lesson, not yet a full verified chapter**. Other chapters and subject-specific learning files are planned.
+
 ## Planned subject pages
 
 For each applicable subject, add a folder with (a) verified source/academic session, (b) original foundational explanations, (c) worked examples, (d) advanced challenge exercises clearly marked supplementary, (e) exam preparation, (f) quick-reference card.
