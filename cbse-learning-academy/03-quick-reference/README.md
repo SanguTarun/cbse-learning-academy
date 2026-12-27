@@ -4,6 +4,14 @@
 
 Build short one-page notes connected to the main class/subject/chapter lesson (do not create detached facts without context).
 
+## Class 10 — emergency revision
+
+[Open Class 10 subject navigator](../01-complete-syllabus/class-10/README.md), then choose a chapter's **Rapid Revision** and **Mind Map**. Each chapter's canonical files stay together so they can be reached from the subject index without copying notes into several places.
+
+**First example:** [Class 10 Maths — Real Numbers: 2/5/15-minute revision](../01-complete-syllabus/class-10/mathematics/chapters/01-real-numbers/rapid-revision.md) · [Mind Map](../01-complete-syllabus/class-10/mathematics/chapters/01-real-numbers/mind-map.md).
+
+**State of library:** This is currently an example pack, not a complete Class 10 quick-revision collection.
+
 ## Available now
 
 [Class 5 Maths: choose a chapter and open its mind map](../01-complete-syllabus/class-05/mathematics/README.md).
