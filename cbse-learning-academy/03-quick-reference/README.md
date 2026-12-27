@@ -1,8 +1,12 @@
 # 03 — Quick Reference
 
-**Status: Structure and template prepared; actual chapter revision cards pending.**
+**Status:** **15 original Class 5 Mathematics chapter revision cards** exist. Other subjects and classes remain planned; cards are supplementary drafts.
 
 Build short one-page notes connected to the main class/subject/chapter lesson (do not create detached facts without context).
+
+## Available now
+
+[Class 5 Maths: choose a chapter and open its mind map](../01-complete-syllabus/class-05/mathematics/README.md).
 
 ## Navigation convention
 
